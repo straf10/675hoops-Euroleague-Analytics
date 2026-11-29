@@ -91,3 +91,13 @@ export function marginText(g: MatchdayGame, c: MarginCheck): string {
   const final = c.actual === 0 ? "Final even" : `Final ${side(c.actual)} by ${Math.abs(c.actual)}`;
   return `${predicted} · ${final} · off by ${c.off}`;
 }
+
+/** When a round's forecasts go live: the first daily run (05:17 UTC, infra/daily-trigger) once its
+ * first tip-off is within 48 h (the round lead in `eurohoops predict`). Keep both in step. */
+export function forecastsLive(r: Pick<MatchdayRound, "start_utc">): Date {
+  const from = Date.parse(r.start_utc) - 48 * 3600e3;
+  const run = new Date(from);
+  run.setUTCHours(5, 17, 0, 0);
+  if (run.getTime() < from) run.setUTCDate(run.getUTCDate() + 1);
+  return run;
+}

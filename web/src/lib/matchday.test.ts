@@ -3,7 +3,7 @@
 
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { matchdayPlan, scorecard, type MatchdayGame, type MatchdayRound } from "./matchday.ts";
+import { forecastsLive, matchdayPlan, scorecard, type MatchdayGame, type MatchdayRound } from "./matchday.ts";
 
 const game = (over: Partial<MatchdayGame> = {}): MatchdayGame => ({
   game_id: "g",
@@ -101,4 +101,11 @@ test("the scorecard counts picks right out of the scored games only", () => {
     game(),
   ]);
   assert.deepEqual(scorecard(r), { right: 2, scored: 3 });
+});
+
+test("forecastsLive: the first 05:17 UTC run within 48 h of the round's first tip-off", () => {
+  // First tip-off Tue 1 Dec 17:45 UTC: 48 h earlier is Sun 29 Nov 17:45, so the Mon 30 Nov run logs it.
+  assert.equal(forecastsLive({ start_utc: "2026-12-01T17:45:00Z" }).toISOString(), "2026-11-30T05:17:00.000Z");
+  // 48 h earlier is 04:00, before that day's run: the same day's run logs it.
+  assert.equal(forecastsLive({ start_utc: "2026-12-03T04:00:00Z" }).toISOString(), "2026-12-01T05:17:00.000Z");
 });
