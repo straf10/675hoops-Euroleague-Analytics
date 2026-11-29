@@ -97,6 +97,7 @@ const c = chart;
                 width={half * 2}
                 height={c.spec.h - c.spec.t - c.spec.b}
                 tabindex="0"
+                role="img"
                 data-tip={tip`<b>${groupLabel(a.phase, a.round)}</b>, after ${a.to_date.games} games<br>${label}: ${score3(a.to_date.model.brier)}`}
                 aria-label={`${groupLabel(a.phase, a.round)}, after ${a.to_date.games} games. ${label} ${score3(a.to_date.model.brier)}.`}
               />

@@ -5,7 +5,7 @@
 // round's fixtures. The choice is made at build time by matchdayPlan (lib/matchday.ts).
 import type { Competition } from "../lib/format";
 import { athensDay } from "../lib/format";
-import { averageMiss, marginCheck, matchdayPlan, scorecard, type MatchdayRound } from "../lib/matchday";
+import { averageMiss, forecastsLive, marginCheck, matchdayPlan, scorecard, type MatchdayRound } from "../lib/matchday";
 import MatchRow from "./MatchRow.astro";
 
 interface Props {
@@ -28,6 +28,9 @@ const dayRange = (r: MatchdayRound) => {
   const days = [...new Set(r.games.map((g) => athensDay(g.tipoff_utc)))];
   return days.length > 2 ? `${days[0]} to ${days.at(-1)}` : days.join(" and ");
 };
+// The day the next round's forecasts appear, while none of them is logged and that day is still ahead.
+const liveAt = next && next.games.every((g) => g.p_home === null) ? forecastsLive(next) : null;
+const liveDay = liveAt && liveAt.getTime() > Date.now() ? athensDay(liveAt.toISOString()) : null;
 ---
 
 <div class="matchday" data-matchday={comp.key}>
@@ -68,7 +71,10 @@ const dayRange = (r: MatchdayRound) => {
         }
         <header class="head next">
           <h4>{next ? `Next round: ${next.round}` : "Next round"}</h4>
-          <p>{next ? `${dayRange(next)}, Athens time` : "No more games are scheduled this season"}</p>
+          <div class="tally">
+            {liveDay && <p class="live">Forecasts go live {liveDay}</p>}
+            <p>{next ? `${dayRange(next)}, Athens time` : "No more games are scheduled this season"}</p>
+          </div>
         </header>
         {
           next && (
@@ -122,6 +128,10 @@ const dayRange = (r: MatchdayRound) => {
   }
   .tally .miss {
     margin-top: 2px;
+  }
+  .head p.live {
+    color: var(--ink);
+    font-weight: 600;
   }
   .head.next {
     margin-top: 32px;

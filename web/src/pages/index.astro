@@ -69,9 +69,18 @@ const scoreRows = [
 
   <header class="page-head wrap">
     <h1>Forecasts</h1>
+    <p class="kicker">EuroLeague win forecasts from 6.75 Analytics, named after the 6.75 m three-point line.</p>
   </header>
 
-  <section class="numbers wrap" aria-label="How much data is behind the forecasts">
+  <section class="numbers wrap" aria-label="Season record and the data behind the forecasts">
+    {
+      ours && (
+        <p class="record">
+          <b>{share(ours.right_pct)}</b> called right across {ours.n} games this season
+          {scoreRows[1] && <span class="vs"> · home-win baseline {scoreRows[1].hit}</span>}
+        </p>
+      )
+    }
     <p class="figures">
       <span><b>{nums.seasons}</b> seasons</span>
       <span class="sep" aria-hidden="true">·</span>
@@ -85,10 +94,10 @@ const scoreRows = [
         )
       }
     </p>
-    <p class="scope">
-      EuroLeague games and play-by-play actions analyzed · <a href={`${base}/methodology/`}>How it works</a>
-      {" · "}
+    <p class="scope">EuroLeague games and play-by-play actions analyzed</p>
+    <p class="trust">
       <a href={`${base}/forecasts/`}>Full forecast record</a>
+      <a href={`${base}/methodology/`}>How it works</a>
     </p>
   </section>
 
@@ -203,11 +212,46 @@ const scoreRows = [
     font-size: 0.8125rem;
     color: var(--muted);
   }
-  .scope a {
+  .kicker {
+    margin-top: 10px;
     color: var(--ink-2);
-    text-decoration: underline;
-    text-decoration-color: var(--rule-strong);
-    text-underline-offset: 3px;
+  }
+  .record {
+    margin-bottom: 18px;
+    font-size: 1.125rem;
+    color: var(--ink-2);
+    font-variant-numeric: tabular-nums;
+  }
+  .record b {
+    color: var(--ink);
+    font-weight: 650;
+  }
+  .record .vs {
+    color: var(--muted);
+    font-size: 0.9375rem;
+  }
+  .trust {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .trust a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 0 16px;
+    border: 1px solid var(--rule-strong);
+    border-radius: 999px;
+    color: var(--ink);
+    font-size: 0.875rem;
+    font-weight: 550;
+    text-decoration: none;
+    transition: border-color 150ms ease, background-color 150ms ease;
+  }
+  .trust a:hover {
+    border-color: var(--ink-2);
+    background: var(--surface);
   }
   .band {
     padding-top: 88px;
