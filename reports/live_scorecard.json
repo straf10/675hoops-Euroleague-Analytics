@@ -2022,7 +2022,7 @@
     }
   },
   "m5inj": {
-    "rows_in_log": 83,
+    "rows_in_log": 93,
     "rows_excluded_late": 0,
     "m5inj": {
       "n": 73,
