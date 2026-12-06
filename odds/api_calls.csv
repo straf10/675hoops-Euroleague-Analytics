@@ -133,3 +133,4 @@ called_at_utc,status,cost,requests_used,requests_remaining,events,rows_written
 2026-12-04T16:27:17Z,200,3,21,479,3,3
 2026-12-05T05:18:12Z,200,0,21,479,0,0
 2026-12-05T16:37:51Z,200,0,21,479,0,0
+2026-12-06T05:18:03Z,200,3,24,476,6,6
