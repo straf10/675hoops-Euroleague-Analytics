@@ -1,5 +1,5 @@
 {
-  "rows_in_log": 163,
+  "rows_in_log": 173,
   "rows_excluded_late": 0,
   "rows_not_provable": 2,
   "games_not_provable": [
@@ -1116,7 +1116,7 @@
     "b0_log_loss": 0.691442
   },
   "m1": {
-    "rows_in_log": 150,
+    "rows_in_log": 160,
     "rows_excluded_late": 0,
     "m1": {
       "n": 150,
@@ -1819,7 +1819,7 @@
     }
   },
   "m5": {
-    "rows_in_log": 130,
+    "rows_in_log": 140,
     "rows_excluded_late": 0,
     "m5": {
       "n": 130,
@@ -2764,7 +2764,7 @@
   },
   "eloh": {
     "trial": true,
-    "rows_in_log": 84,
+    "rows_in_log": 94,
     "rows_excluded_late": 0,
     "metrics": {
       "n": 84,
