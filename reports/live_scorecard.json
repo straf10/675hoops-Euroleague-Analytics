@@ -2535,7 +2535,7 @@
     }
   },
   "m5inj": {
-    "rows_in_log": 113,
+    "rows_in_log": 123,
     "rows_excluded_late": 0,
     "m5inj": {
       "n": 100,
