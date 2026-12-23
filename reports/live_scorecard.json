@@ -7,12 +7,12 @@
     "E2026_3"
   ],
   "elo": {
-    "n": 178,
-    "log_loss": 0.649589,
-    "brier": 0.229688,
-    "accuracy": 0.58427,
-    "margin_mae": 9.740112,
-    "ece": 0.107839,
+    "n": 183,
+    "log_loss": 0.64627,
+    "brier": 0.228093,
+    "accuracy": 0.590164,
+    "margin_mae": 9.768634,
+    "ece": 0.109035,
     "reliability": [
       {
         "low": 0.0,
@@ -31,23 +31,23 @@
       {
         "low": 0.2,
         "high": 0.3,
-        "n": 2,
-        "mean_p": 0.2769,
-        "observed": 0.5
+        "n": 3,
+        "mean_p": 0.268667,
+        "observed": 0.333333
       },
       {
         "low": 0.3,
         "high": 0.4,
-        "n": 8,
-        "mean_p": 0.3602,
-        "observed": 0.125
+        "n": 10,
+        "mean_p": 0.36698,
+        "observed": 0.1
       },
       {
         "low": 0.4,
         "high": 0.5,
-        "n": 30,
-        "mean_p": 0.452193,
-        "observed": 0.466667
+        "n": 31,
+        "mean_p": 0.450852,
+        "observed": 0.483871
       },
       {
         "low": 0.5,
@@ -59,9 +59,9 @@
       {
         "low": 0.6,
         "high": 0.7,
-        "n": 46,
-        "mean_p": 0.648607,
-        "observed": 0.543478
+        "n": 47,
+        "mean_p": 0.648268,
+        "observed": 0.553191
       },
       {
         "low": 0.7,
@@ -85,15 +85,15 @@
         "observed": 1.0
       }
     ],
-    "margin_crps": 6.691058
+    "margin_crps": 6.695678
   },
   "b0": {
-    "n": 178,
-    "log_loss": 0.708188,
-    "brier": 0.257129,
-    "accuracy": 0.539326,
-    "margin_mae": 10.752809,
-    "ece": 0.09314,
+    "n": 183,
+    "log_loss": 0.710254,
+    "brier": 0.258137,
+    "accuracy": 0.535519,
+    "margin_mae": 10.8564,
+    "ece": 0.096947,
     "reliability": [
       {
         "low": 0.0,
@@ -140,9 +140,9 @@
       {
         "low": 0.6,
         "high": 0.7,
-        "n": 178,
+        "n": 183,
         "mean_p": 0.632466,
-        "observed": 0.539326
+        "observed": 0.535519
       },
       {
         "low": 0.7,
@@ -166,20 +166,20 @@
         "observed": null
       }
     ],
-    "margin_crps": 7.41765
+    "margin_crps": 7.496038
   },
   "totals": {
-    "n": 178,
-    "mae": 16.135875
+    "n": 183,
+    "mae": 16.191652
   },
   "all_rows": {
     "elo": {
-      "n": 180,
-      "log_loss": 0.652375,
-      "brier": 0.231013,
-      "accuracy": 0.583333,
-      "margin_mae": 9.676056,
-      "ece": 0.10763,
+      "n": 185,
+      "log_loss": 0.649017,
+      "brier": 0.229399,
+      "accuracy": 0.589189,
+      "margin_mae": 9.706,
+      "ece": 0.108819,
       "reliability": [
         {
           "low": 0.0,
@@ -198,23 +198,23 @@
         {
           "low": 0.2,
           "high": 0.3,
-          "n": 2,
-          "mean_p": 0.2769,
-          "observed": 0.5
+          "n": 3,
+          "mean_p": 0.268667,
+          "observed": 0.333333
         },
         {
           "low": 0.3,
           "high": 0.4,
-          "n": 8,
-          "mean_p": 0.3602,
-          "observed": 0.125
+          "n": 10,
+          "mean_p": 0.36698,
+          "observed": 0.1
         },
         {
           "low": 0.4,
           "high": 0.5,
-          "n": 30,
-          "mean_p": 0.452193,
-          "observed": 0.466667
+          "n": 31,
+          "mean_p": 0.450852,
+          "observed": 0.483871
         },
         {
           "low": 0.5,
@@ -226,9 +226,9 @@
         {
           "low": 0.6,
           "high": 0.7,
-          "n": 47,
-          "mean_p": 0.649126,
-          "observed": 0.531915
+          "n": 48,
+          "mean_p": 0.648783,
+          "observed": 0.541667
         },
         {
           "low": 0.7,
@@ -252,15 +252,15 @@
           "observed": 1.0
         }
       ],
-      "margin_crps": 6.656544
+      "margin_crps": 6.662046
     },
     "b0": {
-      "n": 180,
-      "log_loss": 0.708425,
-      "brier": 0.257244,
-      "accuracy": 0.538889,
-      "margin_mae": 10.680237,
-      "ece": 0.093577,
+      "n": 185,
+      "log_loss": 0.710462,
+      "brier": 0.258239,
+      "accuracy": 0.535135,
+      "margin_mae": 10.78467,
+      "ece": 0.097331,
       "reliability": [
         {
           "low": 0.0,
@@ -307,9 +307,9 @@
         {
           "low": 0.6,
           "high": 0.7,
-          "n": 180,
+          "n": 185,
           "mean_p": 0.632466,
-          "observed": 0.538889
+          "observed": 0.535135
         },
         {
           "low": 0.7,
@@ -333,11 +333,11 @@
           "observed": null
         }
       ],
-      "margin_crps": 7.373163
+      "margin_crps": 7.451906
     },
     "totals": {
-      "n": 180,
-      "mae": 16.041181
+      "n": 185,
+      "mae": 16.098914
     }
   },
   "rolling": {
@@ -1245,26 +1245,61 @@
         "n": 178,
         "elo": 0.71338,
         "b0": 0.729534
+      },
+      {
+        "game_id": "E2026_181",
+        "tipoff_utc": "2026-12-22T17:00:00Z",
+        "n": 179,
+        "elo": 0.704385,
+        "b0": 0.729534
+      },
+      {
+        "game_id": "E2026_182",
+        "tipoff_utc": "2026-12-22T18:45:00Z",
+        "n": 180,
+        "elo": 0.681816,
+        "b0": 0.718678
+      },
+      {
+        "game_id": "E2026_183",
+        "tipoff_utc": "2026-12-22T19:00:00Z",
+        "n": 181,
+        "elo": 0.669974,
+        "b0": 0.718678
+      },
+      {
+        "game_id": "E2026_184",
+        "tipoff_utc": "2026-12-22T19:00:00Z",
+        "n": 182,
+        "elo": 0.653728,
+        "b0": 0.718678
+      },
+      {
+        "game_id": "E2026_185",
+        "tipoff_utc": "2026-12-22T19:30:00Z",
+        "n": 183,
+        "elo": 0.65657,
+        "b0": 0.707822
       }
     ]
   },
   "warnings": [],
   "market": {
-    "n": 134,
-    "log_loss": 0.632639,
-    "elo_log_loss": 0.644265,
-    "b0_log_loss": 0.697128
+    "n": 139,
+    "log_loss": 0.629027,
+    "elo_log_loss": 0.640087,
+    "b0_log_loss": 0.700246
   },
   "m1": {
     "rows_in_log": 180,
     "rows_excluded_late": 0,
     "m1": {
-      "n": 170,
-      "log_loss": 0.650366,
-      "brier": 0.230281,
-      "accuracy": 0.6,
-      "margin_mae": 9.785647,
-      "ece": 0.080612,
+      "n": 175,
+      "log_loss": 0.645061,
+      "brier": 0.227806,
+      "accuracy": 0.605714,
+      "margin_mae": 9.778343,
+      "ece": 0.077985,
       "reliability": [
         {
           "low": 0.0,
@@ -1283,16 +1318,16 @@
         {
           "low": 0.2,
           "high": 0.3,
-          "n": 4,
-          "mean_p": 0.28095,
-          "observed": 0.25
+          "n": 6,
+          "mean_p": 0.271233,
+          "observed": 0.166667
         },
         {
           "low": 0.3,
           "high": 0.4,
-          "n": 15,
-          "mean_p": 0.350533,
-          "observed": 0.333333
+          "n": 17,
+          "mean_p": 0.3515,
+          "observed": 0.352941
         },
         {
           "low": 0.4,
@@ -1311,9 +1346,9 @@
         {
           "low": 0.6,
           "high": 0.7,
-          "n": 43,
-          "mean_p": 0.658572,
-          "observed": 0.488372
+          "n": 44,
+          "mean_p": 0.658905,
+          "observed": 0.5
         },
         {
           "low": 0.7,
@@ -1337,14 +1372,14 @@
           "observed": 1.0
         }
       ],
-      "margin_crps": 6.72989,
-      "totals_mae": 15.600471,
-      "totals_crps": 11.027548
+      "margin_crps": 6.713548,
+      "totals_mae": 15.561657,
+      "totals_crps": 11.027732
     },
     "same_games_as_elo": {
-      "n": 170,
-      "m1_log_loss": 0.650366,
-      "elo_log_loss": 0.655244
+      "n": 175,
+      "m1_log_loss": 0.645061,
+      "elo_log_loss": 0.651611
     },
     "rolling": {
       "window": 50,
@@ -2074,6 +2109,36 @@
           "tipoff_utc": "2026-12-18T19:45:00Z",
           "n": 170,
           "m1": 0.703495
+        },
+        {
+          "game_id": "E2026_181",
+          "tipoff_utc": "2026-12-22T17:00:00Z",
+          "n": 171,
+          "m1": 0.691137
+        },
+        {
+          "game_id": "E2026_182",
+          "tipoff_utc": "2026-12-22T18:45:00Z",
+          "n": 172,
+          "m1": 0.667502
+        },
+        {
+          "game_id": "E2026_183",
+          "tipoff_utc": "2026-12-22T19:00:00Z",
+          "n": 173,
+          "m1": 0.654702
+        },
+        {
+          "game_id": "E2026_184",
+          "tipoff_utc": "2026-12-22T19:00:00Z",
+          "n": 174,
+          "m1": 0.63869
+        },
+        {
+          "game_id": "E2026_185",
+          "tipoff_utc": "2026-12-22T19:30:00Z",
+          "n": 175,
+          "m1": 0.64436
         }
       ]
     }
@@ -2082,12 +2147,12 @@
     "rows_in_log": 160,
     "rows_excluded_late": 0,
     "m5": {
-      "n": 150,
-      "log_loss": 0.643969,
-      "brier": 0.227871,
-      "accuracy": 0.606667,
-      "margin_mae": 9.761533,
-      "ece": 0.126697,
+      "n": 155,
+      "log_loss": 0.639093,
+      "brier": 0.225576,
+      "accuracy": 0.612903,
+      "margin_mae": 9.771484,
+      "ece": 0.12251,
       "reliability": [
         {
           "low": 0.0,
@@ -2106,8 +2171,8 @@
         {
           "low": 0.2,
           "high": 0.3,
-          "n": 5,
-          "mean_p": 0.26356,
+          "n": 7,
+          "mean_p": 0.259643,
           "observed": 0.0
         },
         {
@@ -2120,9 +2185,9 @@
         {
           "low": 0.4,
           "high": 0.5,
-          "n": 18,
-          "mean_p": 0.460367,
-          "observed": 0.333333
+          "n": 20,
+          "mean_p": 0.45802,
+          "observed": 0.35
         },
         {
           "low": 0.5,
@@ -2134,9 +2199,9 @@
         {
           "low": 0.6,
           "high": 0.7,
-          "n": 31,
-          "mean_p": 0.658371,
-          "observed": 0.483871
+          "n": 32,
+          "mean_p": 0.656891,
+          "observed": 0.5
         },
         {
           "low": 0.7,
@@ -2160,14 +2225,14 @@
           "observed": 1.0
         }
       ],
-      "margin_crps": 6.696183,
-      "totals_mae": 15.679867,
-      "totals_crps": 11.17543
+      "margin_crps": 6.68068,
+      "totals_mae": 15.643419,
+      "totals_crps": 11.157459
     },
     "same_games_as_elo": {
-      "n": 150,
-      "m5_log_loss": 0.643969,
-      "elo_log_loss": 0.660041
+      "n": 155,
+      "m5_log_loss": 0.639093,
+      "elo_log_loss": 0.655786
     },
     "rolling": {
       "window": 50,
@@ -2777,6 +2842,36 @@
           "tipoff_utc": "2026-12-18T19:45:00Z",
           "n": 150,
           "m5": 0.656293
+        },
+        {
+          "game_id": "E2026_181",
+          "tipoff_utc": "2026-12-22T17:00:00Z",
+          "n": 151,
+          "m5": 0.647905
+        },
+        {
+          "game_id": "E2026_182",
+          "tipoff_utc": "2026-12-22T18:45:00Z",
+          "n": 152,
+          "m5": 0.629124
+        },
+        {
+          "game_id": "E2026_183",
+          "tipoff_utc": "2026-12-22T19:00:00Z",
+          "n": 153,
+          "m5": 0.623636
+        },
+        {
+          "game_id": "E2026_184",
+          "tipoff_utc": "2026-12-22T19:00:00Z",
+          "n": 154,
+          "m5": 0.612324
+        },
+        {
+          "game_id": "E2026_185",
+          "tipoff_utc": "2026-12-22T19:30:00Z",
+          "n": 155,
+          "m5": 0.619668
         }
       ]
     }
@@ -2785,12 +2880,12 @@
     "rows_in_log": 133,
     "rows_excluded_late": 0,
     "m5inj": {
-      "n": 113,
-      "log_loss": 0.646829,
-      "brier": 0.228859,
-      "accuracy": 0.60177,
-      "margin_mae": 10.073805,
-      "ece": 0.095835,
+      "n": 118,
+      "log_loss": 0.640105,
+      "brier": 0.225697,
+      "accuracy": 0.610169,
+      "margin_mae": 10.072458,
+      "ece": 0.091903,
       "reliability": [
         {
           "low": 0.0,
@@ -2809,9 +2904,9 @@
         {
           "low": 0.2,
           "high": 0.3,
-          "n": 6,
-          "mean_p": 0.269417,
-          "observed": 0.166667
+          "n": 8,
+          "mean_p": 0.265075,
+          "observed": 0.125
         },
         {
           "low": 0.3,
@@ -2823,9 +2918,9 @@
         {
           "low": 0.4,
           "high": 0.5,
-          "n": 13,
-          "mean_p": 0.460723,
-          "observed": 0.384615
+          "n": 15,
+          "mean_p": 0.4593,
+          "observed": 0.4
         },
         {
           "low": 0.5,
@@ -2837,9 +2932,9 @@
         {
           "low": 0.6,
           "high": 0.7,
-          "n": 17,
-          "mean_p": 0.655135,
-          "observed": 0.411765
+          "n": 18,
+          "mean_p": 0.652683,
+          "observed": 0.444444
         },
         {
           "low": 0.7,
@@ -2863,14 +2958,14 @@
           "observed": 1.0
         }
       ],
-      "margin_crps": 6.908509,
-      "totals_mae": 16.421504,
-      "totals_crps": 11.635013
+      "margin_crps": 6.878397,
+      "totals_mae": 16.342203,
+      "totals_crps": 11.591933
     },
     "same_games_as_elo": {
-      "n": 113,
-      "m5inj_log_loss": 0.646829,
-      "elo_log_loss": 0.65806
+      "n": 118,
+      "m5inj_log_loss": 0.640105,
+      "elo_log_loss": 0.652554
     },
     "rolling": {
       "window": 50,
@@ -3258,6 +3353,36 @@
           "tipoff_utc": "2026-12-18T19:45:00Z",
           "n": 113,
           "m5inj": 0.660354
+        },
+        {
+          "game_id": "E2026_181",
+          "tipoff_utc": "2026-12-22T17:00:00Z",
+          "n": 114,
+          "m5inj": 0.652292
+        },
+        {
+          "game_id": "E2026_182",
+          "tipoff_utc": "2026-12-22T18:45:00Z",
+          "n": 115,
+          "m5inj": 0.633511
+        },
+        {
+          "game_id": "E2026_183",
+          "tipoff_utc": "2026-12-22T19:00:00Z",
+          "n": 116,
+          "m5inj": 0.628286
+        },
+        {
+          "game_id": "E2026_184",
+          "tipoff_utc": "2026-12-22T19:00:00Z",
+          "n": 117,
+          "m5inj": 0.617085
+        },
+        {
+          "game_id": "E2026_185",
+          "tipoff_utc": "2026-12-22T19:30:00Z",
+          "n": 118,
+          "m5inj": 0.623652
         }
       ]
     }
@@ -3267,12 +3392,12 @@
     "rows_in_log": 114,
     "rows_excluded_late": 0,
     "metrics": {
-      "n": 104,
-      "log_loss": 0.661413,
-      "brier": 0.234677,
-      "accuracy": 0.615385,
-      "margin_mae": 10.179038,
-      "ece": 0.092595,
+      "n": 109,
+      "log_loss": 0.654616,
+      "brier": 0.231415,
+      "accuracy": 0.623853,
+      "margin_mae": 10.200183,
+      "ece": 0.089757,
       "reliability": [
         {
           "low": 0.0,
@@ -3291,23 +3416,23 @@
         {
           "low": 0.2,
           "high": 0.3,
-          "n": 0,
-          "mean_p": null,
-          "observed": null
+          "n": 1,
+          "mean_p": 0.2775,
+          "observed": 0.0
         },
         {
           "low": 0.3,
           "high": 0.4,
-          "n": 6,
-          "mean_p": 0.370717,
-          "observed": 0.166667
+          "n": 8,
+          "mean_p": 0.375912,
+          "observed": 0.125
         },
         {
           "low": 0.4,
           "high": 0.5,
-          "n": 19,
-          "mean_p": 0.459737,
-          "observed": 0.421053
+          "n": 20,
+          "mean_p": 0.45871,
+          "observed": 0.45
         },
         {
           "low": 0.5,
@@ -3319,9 +3444,9 @@
         {
           "low": 0.6,
           "high": 0.7,
-          "n": 20,
-          "mean_p": 0.65198,
-          "observed": 0.4
+          "n": 21,
+          "mean_p": 0.652071,
+          "observed": 0.428571
         },
         {
           "low": 0.7,
@@ -3348,9 +3473,9 @@
       "margin_crps": null
     },
     "same_games_as_elo": {
-      "n": 104,
-      "eloh_log_loss": 0.661413,
-      "elo_log_loss": 0.659933
+      "n": 109,
+      "eloh_log_loss": 0.654616,
+      "elo_log_loss": 0.653886
     }
   }
 }
